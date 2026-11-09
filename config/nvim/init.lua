@@ -137,8 +137,9 @@ require("lazy").setup({
     { "ellisonleao/gruvbox.nvim" },
     { "phha/zenburn.nvim" },
     { "rebelot/kanagawa.nvim" },
-    { "rose-pine/neovim",        name = "rose-pine" },
+    { "rose-pine/neovim", name = "rose-pine" },
     { "neanias/everforest-nvim" },
+    { "stefanvanburen/usgc-nvim" },
     -- fuzzy finder
     {
         "nvim-telescope/telescope.nvim",
@@ -173,15 +174,14 @@ require("lazy").setup({
         end
     },
 
-    -- -- fancy syntax highlighter thingie
-    -- {
-    --     "nvim-treesitter/nvim-treesitter",
-    --     config = function()
-    --         require("nvim-treesitter").install({
-    --             "c", "lua", "vim", "vimdoc", "query", "python"
-    --         })
-    --     end,
-    -- },
+    -- treesitter is built into vim now but this provides a parser mgr.
+    {
+        "romus204/tree-sitter-manager.nvim",
+        dependencies = {}, -- tree-sitter CLI must be installed system-wide
+        config = function()
+            require("tree-sitter-manager").setup()
+        end,
+    },
     -- Git API
     { "tpope/vim-fugitive" },
     { "tpope/vim-rhubarb" }, -- adds github stuff
