@@ -18,3 +18,12 @@ config/iterm2/AppSupport
 .claude/cache
 .claude/backups
 .claude/downloads
+.claude/plugins/cache
+.claude/mcp-needs-auth-cache.json
+.claude/plugins/*cache*
+.claude/history.jsonl
+.claude/.last-cleanup
+.claude/file-history
+.claude/debug
+.claude/projects
+.claude/.last-update-result.json
